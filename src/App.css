@@ -1,0 +1,14 @@
+
+.fruit {
+  color: rgb(140, 240, 235) 
+}
+
+.vegetable {
+  color: rgb(161, 135, 231) 
+}
+
+.button {
+  background-color: black;
+  border-color: rgba(114, 114, 214, 0.767);
+  color: rgba(197, 148, 243, 0.719);
+}
